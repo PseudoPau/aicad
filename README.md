@@ -8,7 +8,6 @@ aicad 是一项面向工业仓储货架方案的 agent 编排实验，时间约�
 
 我在项目中负责场景洞察、需求评估、功能设计、agent 编排、协议制定、skill 整合和基础交互框架搭建。过程先界定工业仓储现场的任务边界，再拆分资料整理、候选提取、参数校验、几何构造和文件交付等职责，制定统一的数据协议和状态规则；随后用同一套 Layout 约束 CLI、网页预览和 CAD translator，补充固定 fixture 与测试，最后用本地 UI 串起输入到输出。当前结果是离线 fixture → 校验 → manifest 链路可运行，参数错误和环境阻塞有明确反馈，8 项纯 Python 测试通过。CadQuery 环境不可用时仍可验证参数、Layout manifest 和浏览器布局预览；双排连接杆、真实尺寸资料、承载和生产可行性尚待补充，因此它是可继续验证的方案工具原型。
 
-产品页面与跳转基准见 [docs/aicad-product-flow-outline.md](docs/aicad-product-flow-outline.md)。
 
 ## 输入、输出与工作流
 
@@ -94,4 +93,4 @@ Layout 统一排布、框架位置、层高与斜撑分段；CLI 预览和 CAD t
 .\.venv\Scripts\python.exe main.py --image .\tests\rack_photo.jpg --output-dir .\output
 ```
 
-重新进入项目请先读 [REASSESSMENT.md](REASSESSMENT.md)。
+
