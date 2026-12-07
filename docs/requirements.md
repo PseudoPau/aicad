@@ -2,7 +2,7 @@
 
 状态：**v0.2（2026-11-19），已分拣**。现状一栏核对的是基线提交 `a274779`。
 
-本文件是需求的唯一出处。流程、原型和 README 只引用这里的编号，不再各写一套。用户流程见 [flow.md](flow.md)，关键取舍见 [decisions.md](decisions.md)，此前的计划见 [history/PLAN-2026-11-19.md](history/PLAN-2026-11-19.md)。
+本文件是需求的唯一出处。流程、原型和 README 只引用这里的编号，不再各写一套。用户流程见 [flow.md](flow.md)，关键取舍见 [decisions.md](decisions.md)，此前的计划已退出当前目录，可从 Git 历史查找。本文“现状”固定于上述基线，当前可运行能力以 [README](../README.md) 和安装验收文档为准；项目目前封存。
 
 ## 1. 定位
 
